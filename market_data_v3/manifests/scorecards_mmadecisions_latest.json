@@ -3,42 +3,12 @@
   "decisions_refreshed": 12,
   "direct_feature_use": false,
   "discovery_year": 2026,
-  "generated_utc": "2026-11-27T19:40:27.440745+00:00",
+  "generated_utc": "2026-11-28T18:31:08.832892+00:00",
   "global_requests_per_second": 4.0,
   "known_pages_refreshed": 12,
   "output": "store/reference/source=mmadecisions/dataset=official_scorecards/data.parquet",
-  "output_sha256": "130861e038fa96223aa59e1c5f33c42412ba0cbf60c0e6cfb98fd5ba413e0008",
+  "output_sha256": "06267620f092e6f1eba44361723811142f259efe3d3918193f12a3951192da28",
   "pages": [
-    {
-      "rows": 9,
-      "sha256": "e32f2178d636da6b588b123dfeb9208dc9b13bd0d7cd1d41a7d2701306094552",
-      "url": "https://mmadecisions.com/decision/16470/Luis-Gurule-vs-Bilal-Hasan"
-    },
-    {
-      "rows": 9,
-      "sha256": "e34c17a345e1e086d7a5a3b832b0d1628742ce43caf64168c792ccb586bb61af",
-      "url": "https://mmadecisions.com/decision/16471/Kevin-Holland-vs-Uros-Medic"
-    },
-    {
-      "rows": 9,
-      "sha256": "3400d0d1c69d6231e35dd1605cd0a183b50df2869f8308ed436e8dbefa1df54d",
-      "url": "https://mmadecisions.com/decision/16472/Caio-Borralho-vs-Yousri-Belgaroui"
-    },
-    {
-      "rows": 15,
-      "sha256": "4671f9b6848bdb1fc7ad1ab91b2236719a3d0cd4afa6ff2abe224523b56987b8",
-      "url": "https://mmadecisions.com/decision/16474/Ciryl-Gane-vs-Josh-Hokit"
-    },
-    {
-      "rows": 9,
-      "sha256": "3d9d9f1f4f2751bb91e32dd111e6fd26cdc37e5e2a3371c51b7b360d3a65633e",
-      "url": "https://mmadecisions.com/decision/16480/Dom-Mar-Fan-vs-Nikolas-Motta"
-    },
-    {
-      "rows": 9,
-      "sha256": "a14fd65e1717151cb2fbab6570c2427d0a25524fc2148edbc8a603605adece83",
-      "url": "https://mmadecisions.com/decision/16483/Tahir-Abdullayev-vs-Jake-Matthews"
-    },
     {
       "rows": 9,
       "sha256": "262e081c91d5750f37b6b8b7f6732416732e1a495300954bf9279ca706d6457d",
@@ -46,32 +16,62 @@
     },
     {
       "rows": 9,
-      "sha256": "71f49eb3ba3068f4c8ba6438dcc833a4d4a5c5dd216fa5c7f038b330449315e5",
+      "sha256": "ff630ab918173f9de8b4f6c2f16202222a70a2e34612271052d13024fa6ea0f6",
       "url": "https://mmadecisions.com/decision/16486/Santiago-Luna-vs-Aleksandre-Topuria"
     },
     {
       "rows": 9,
-      "sha256": "97c164d8caf18c6a5983f6458517d94d7b0c3d35ea7d1b242b23dcaee9b1cd07",
+      "sha256": "eee9075bd7d5c924c03678d61715309852d104c2d19b01df2e354b82c115f7c5",
       "url": "https://mmadecisions.com/decision/16487/Ikram-Aliskerov-vs-Jared-Cannonier"
     },
     {
       "rows": 9,
-      "sha256": "75993c76a73eec40e0efb94f39e0b01fd32f6bc21b85949edab1d4a8526992f3",
+      "sha256": "08a0a817640ed0a21d253fdc8275d45c2cf3731f07a1dbe86ee8e21d31297d3f",
       "url": "https://mmadecisions.com/decision/16488/Kyoji-Horiguchi-vs-Asu-Almabayev"
     },
     {
       "rows": 9,
-      "sha256": "4cfbdaccd0df2f888bcc007a27d12b8976541874cc996ea64f6b76da66ced8a6",
+      "sha256": "75380fe48242098b9e836136de27b053a473c631d27fe2773038d8c8e5715418",
       "url": "https://mmadecisions.com/decision/16489/Dan-Hooker-vs-Brian-Ortega"
     },
     {
       "rows": 9,
-      "sha256": "d75755b23c8d5543b33ec6bba9f9f07085618d5e7e1783d88df2624781edc864",
+      "sha256": "8820bc0e51fbcf81a2a57369d74bab06380b1dd756742d7ae940ccba0660b2b2",
       "url": "https://mmadecisions.com/decision/16490/Kevin-Vallejos-vs-Aljamain-Sterling"
+    },
+    {
+      "rows": 9,
+      "sha256": "f1768619c57bc510d2e22d3e8426681f51824506595d28dd88b53191a7be2e92",
+      "url": "https://mmadecisions.com/decision/16492/Mohamed-El-Karchouh-vs-Kevin-Kehoe"
+    },
+    {
+      "rows": 9,
+      "sha256": "af7fcb65f1e1300d631046701806487f390af4c0632812c409b04059b721f4c1",
+      "url": "https://mmadecisions.com/decision/16493/Jordan-Molinari-vs-Mariano-Neto"
+    },
+    {
+      "rows": 9,
+      "sha256": "beccad33e39d67e3f330b2b3c888482f9ef8c24a1286ee78e6462404b26a7370",
+      "url": "https://mmadecisions.com/decision/16494/Nathanael-Woods-vs-Angelo-Maria-Terenzio"
+    },
+    {
+      "rows": 9,
+      "sha256": "1743421ac9841502441d1f3a8c94aba4cfcac7cc906cdfecff407f7ac173ddb8",
+      "url": "https://mmadecisions.com/decision/16495/Tanio-Pagliariccio-vs-Igor-Wojtas"
+    },
+    {
+      "rows": 9,
+      "sha256": "4211db0f65dede8f6f7010c2ab23a8e9b802f3893ac3713387d6e38039b29773",
+      "url": "https://mmadecisions.com/decision/16496/Oscar-Ownsworth-vs-Alexander-Loof"
+    },
+    {
+      "rows": 9,
+      "sha256": "ca32825955307e23c0bd397299bee103e4b2ad8c3d7e86d828c8de003b2e442a",
+      "url": "https://mmadecisions.com/decision/16497/Chasen-Blair-vs-Nathan-Jones"
     }
   ],
   "pages_refreshed": 12,
   "source_pacing_seconds": 0.25,
-  "total_rows": 35400,
+  "total_rows": 35454,
   "workers": 6
 }
