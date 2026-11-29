@@ -3,25 +3,15 @@
   "decisions_refreshed": 12,
   "direct_feature_use": false,
   "discovery_year": 2026,
-  "generated_utc": "2026-11-28T18:31:08.832892+00:00",
+  "generated_utc": "2026-11-29T18:54:29.024087+00:00",
   "global_requests_per_second": 4.0,
   "known_pages_refreshed": 12,
   "output": "store/reference/source=mmadecisions/dataset=official_scorecards/data.parquet",
-  "output_sha256": "06267620f092e6f1eba44361723811142f259efe3d3918193f12a3951192da28",
+  "output_sha256": "1508701abd30f540e44fdd16562afdb48360972717cb1706ca28e4c3638f4505",
   "pages": [
     {
       "rows": 9,
-      "sha256": "262e081c91d5750f37b6b8b7f6732416732e1a495300954bf9279ca706d6457d",
-      "url": "https://mmadecisions.com/decision/16485/Tallison-Teixeira-vs-Shamil-Gaziev"
-    },
-    {
-      "rows": 9,
-      "sha256": "ff630ab918173f9de8b4f6c2f16202222a70a2e34612271052d13024fa6ea0f6",
-      "url": "https://mmadecisions.com/decision/16486/Santiago-Luna-vs-Aleksandre-Topuria"
-    },
-    {
-      "rows": 9,
-      "sha256": "eee9075bd7d5c924c03678d61715309852d104c2d19b01df2e354b82c115f7c5",
+      "sha256": "635a126c192e5ef2262a929996f1d7c288b5fa2d8bdd79a2faf8d959dd0c64ef",
       "url": "https://mmadecisions.com/decision/16487/Ikram-Aliskerov-vs-Jared-Cannonier"
     },
     {
@@ -31,12 +21,12 @@
     },
     {
       "rows": 9,
-      "sha256": "75380fe48242098b9e836136de27b053a473c631d27fe2773038d8c8e5715418",
+      "sha256": "19035f35df16a05a2f160816ffa3fb4152f2f34f46527a0777656ac30e8d30fa",
       "url": "https://mmadecisions.com/decision/16489/Dan-Hooker-vs-Brian-Ortega"
     },
     {
       "rows": 9,
-      "sha256": "8820bc0e51fbcf81a2a57369d74bab06380b1dd756742d7ae940ccba0660b2b2",
+      "sha256": "27024a5211f18345dae7f1c2005476b52d0756f435bb4d4dd309e17791258bad",
       "url": "https://mmadecisions.com/decision/16490/Kevin-Vallejos-vs-Aljamain-Sterling"
     },
     {
@@ -68,10 +58,20 @@
       "rows": 9,
       "sha256": "ca32825955307e23c0bd397299bee103e4b2ad8c3d7e86d828c8de003b2e442a",
       "url": "https://mmadecisions.com/decision/16497/Chasen-Blair-vs-Nathan-Jones"
+    },
+    {
+      "rows": 9,
+      "sha256": "23e9a44e5ef40c583d67421a23f041af102566e95f267ac04f92c04709e5cd9a",
+      "url": "https://mmadecisions.com/decision/16498/Branden-Guest-vs-Owen-Cartridge"
+    },
+    {
+      "rows": 9,
+      "sha256": "44a8e3d403b86dd8140dccaef8a540bd444a2d25313cdb85c08bd3c2da6b8ef8",
+      "url": "https://mmadecisions.com/decision/16499/Jack-McLoughlin-vs-Jack-Corr"
     }
   ],
   "pages_refreshed": 12,
   "source_pacing_seconds": 0.25,
-  "total_rows": 35454,
+  "total_rows": 35472,
   "workers": 6
 }
