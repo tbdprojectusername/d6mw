@@ -3,20 +3,20 @@
   "decisions_refreshed": 12,
   "direct_feature_use": false,
   "discovery_year": 2026,
-  "generated_utc": "2026-11-29T18:54:29.024087+00:00",
+  "generated_utc": "2026-11-30T23:45:02.219728+00:00",
   "global_requests_per_second": 4.0,
   "known_pages_refreshed": 12,
   "output": "store/reference/source=mmadecisions/dataset=official_scorecards/data.parquet",
-  "output_sha256": "1508701abd30f540e44fdd16562afdb48360972717cb1706ca28e4c3638f4505",
+  "output_sha256": "ae9cea24188b42e307d58a491ab79ca4c3f94b2e099bec2f35b8401847409db7",
   "pages": [
     {
       "rows": 9,
-      "sha256": "635a126c192e5ef2262a929996f1d7c288b5fa2d8bdd79a2faf8d959dd0c64ef",
+      "sha256": "fa7a7271f35386d218ddfc0651e9626d3389fc54928c108ff861a85483fd10eb",
       "url": "https://mmadecisions.com/decision/16487/Ikram-Aliskerov-vs-Jared-Cannonier"
     },
     {
       "rows": 9,
-      "sha256": "08a0a817640ed0a21d253fdc8275d45c2cf3731f07a1dbe86ee8e21d31297d3f",
+      "sha256": "c8577ab728abd860e97f591c19c65880ed76d9595297ddca1df35a14672cfe3a",
       "url": "https://mmadecisions.com/decision/16488/Kyoji-Horiguchi-vs-Asu-Almabayev"
     },
     {
@@ -26,7 +26,7 @@
     },
     {
       "rows": 9,
-      "sha256": "27024a5211f18345dae7f1c2005476b52d0756f435bb4d4dd309e17791258bad",
+      "sha256": "bf4d7640e39509ce670aaaec45a287498966eab6468b5719e9aa80e56c9c6f82",
       "url": "https://mmadecisions.com/decision/16490/Kevin-Vallejos-vs-Aljamain-Sterling"
     },
     {
