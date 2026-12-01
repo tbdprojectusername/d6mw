@@ -1,7 +1,7 @@
 {
   "contract": "MARKET-DATA-REFERENCE-RAW-1",
   "direct_feature_use": false,
-  "generated_utc": "2026-11-24T01:38:09.712320+00:00",
+  "generated_utc": "2026-12-01T04:39:21.805924+00:00",
   "outputs": [
     {
       "columns": [
@@ -12,7 +12,7 @@
         "blue_fighter_total_pts"
       ],
       "output": "store/reference/source=ufc_datalab/dataset=scorecards_ocr/data.parquet",
-      "output_sha256": "109e386ec9a5cde111193c536fc033ae3496f93944f93cdf707c2b2faff38447",
+      "output_sha256": "de0ded79b4eeaa42632f9c9e1d06735161598172ddb6982931b5f34200dbddf5",
       "rows": 2251,
       "source_file": "data/scorecards/OCR_parsed_scorecards/SCORECARDS.csv",
       "source_file_bytes": 128717,
@@ -83,7 +83,7 @@
         "blue_fighter_sig_str_ground_pct"
       ],
       "output": "store/reference/source=ufc_datalab/dataset=stats_raw/data.parquet",
-      "output_sha256": "d18ee791b5eb83a26cda8af50d4662a57ced7f7a144d977070fab04b27be76d5",
+      "output_sha256": "27b0051a9225387334b657f5cb19bb43fd90c56a78813fdfaa7257fb12151700",
       "rows": 8737,
       "source_file": "data/stats/stats_raw.csv",
       "source_file_bytes": 4249642,

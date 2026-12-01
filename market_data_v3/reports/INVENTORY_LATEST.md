@@ -1,6 +1,6 @@
 # Market data inventory
 
-Generated: 2026-11-30T23:45:20.499890+00:00
+Generated: 2026-12-01T04:39:27.586691+00:00
 Parquet: 570 files / 509.7 MiB
 
 ## Live capture
