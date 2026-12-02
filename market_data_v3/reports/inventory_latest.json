@@ -1,6 +1,6 @@
 {
   "contract": "MARKET-DATA-INVENTORY-1",
-  "generated_utc": "2026-12-01T04:39:27.586691+00:00",
+  "generated_utc": "2026-12-02T08:18:04.828200+00:00",
   "historical_props_by_category": [
     {
       "category": "A_5",
@@ -564,8 +564,8 @@
       "source": "fightodds_live"
     }
   ],
-  "parquet_bytes": 534465468,
-  "parquet_files": 570,
+  "parquet_bytes": 534512930,
+  "parquet_files": 572,
   "reference_by_table": [
     {
       "dataset": "event_details",
@@ -632,15 +632,15 @@
     {
       "dataset": "rankings",
       "first_snapshot": "2026-08-23",
-      "last_snapshot": "2026-11-30",
-      "row_count": 20384,
+      "last_snapshot": "2026-12-02",
+      "row_count": 20592,
       "source": "octagon_api"
     },
     {
       "dataset": "roster",
       "first_snapshot": "2026-08-23",
-      "last_snapshot": "2026-11-30",
-      "row_count": 17052,
+      "last_snapshot": "2026-12-02",
+      "row_count": 17226,
       "source": "octagon_api"
     }
   ]

@@ -3,11 +3,11 @@
   "decisions_refreshed": 12,
   "direct_feature_use": false,
   "discovery_year": 2026,
-  "generated_utc": "2026-11-30T23:45:02.219728+00:00",
+  "generated_utc": "2026-12-02T08:17:36.218398+00:00",
   "global_requests_per_second": 4.0,
   "known_pages_refreshed": 12,
   "output": "store/reference/source=mmadecisions/dataset=official_scorecards/data.parquet",
-  "output_sha256": "ae9cea24188b42e307d58a491ab79ca4c3f94b2e099bec2f35b8401847409db7",
+  "output_sha256": "15e44aad65d9c88925ba12a669171fb2951e718f7c14e17856ac9fb79d93bc84",
   "pages": [
     {
       "rows": 9,
@@ -26,7 +26,7 @@
     },
     {
       "rows": 9,
-      "sha256": "bf4d7640e39509ce670aaaec45a287498966eab6468b5719e9aa80e56c9c6f82",
+      "sha256": "70bf9d15ba1edd30c71785afab0710d738f3d9dc2126ccaaaa6565b58b133482",
       "url": "https://mmadecisions.com/decision/16490/Kevin-Vallejos-vs-Aljamain-Sterling"
     },
     {
