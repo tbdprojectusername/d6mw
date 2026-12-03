@@ -1,7 +1,7 @@
 # Market data inventory
 
-Generated: 2026-12-02T08:18:04.828200+00:00
-Parquet: 572 files / 509.8 MiB
+Generated: 2026-12-03T12:56:07.687967+00:00
+Parquet: 574 files / 509.8 MiB
 
 ## Live capture
 
@@ -95,7 +95,7 @@ Parquet: 572 files / 509.8 MiB
 
 | Source | Table | Rows | First | Last |
 |---|---|---:|---|---|
-| octagon_api | rankings | 20,592 | 2026-08-23 | 2026-12-02 |
-| octagon_api | roster | 17,226 | 2026-08-23 | 2026-12-02 |
+| octagon_api | rankings | 20,800 | 2026-08-23 | 2026-12-03 |
+| octagon_api | roster | 17,400 | 2026-08-23 | 2026-12-03 |
 
 Historical book policy is preserved separately from effective row eligibility; unresolved rows remain unusable. Raw reference and snapshot tables also remain feature-ineligible until point-in-time canonical transforms pass their own gates.
