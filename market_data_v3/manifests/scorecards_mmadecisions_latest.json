@@ -3,15 +3,15 @@
   "decisions_refreshed": 12,
   "direct_feature_use": false,
   "discovery_year": 2026,
-  "generated_utc": "2026-12-03T12:55:43.743237+00:00",
+  "generated_utc": "2026-12-04T19:29:04.972374+00:00",
   "global_requests_per_second": 4.0,
   "known_pages_refreshed": 12,
   "output": "store/reference/source=mmadecisions/dataset=official_scorecards/data.parquet",
-  "output_sha256": "901f78eda8b99cf9bfcc3bbd9cca49e8578092e5ec414e403445cd850ab880ba",
+  "output_sha256": "6e0888805e6973f1def4d5cbfad3464d81396c9941c43fcb6e5778667513a55e",
   "pages": [
     {
       "rows": 9,
-      "sha256": "d125e312b00098b78bd8e62d768fb21cff7acfc0fa1f2e46872da01af0f7e00c",
+      "sha256": "fa7a7271f35386d218ddfc0651e9626d3389fc54928c108ff861a85483fd10eb",
       "url": "https://mmadecisions.com/decision/16487/Ikram-Aliskerov-vs-Jared-Cannonier"
     },
     {
@@ -26,7 +26,7 @@
     },
     {
       "rows": 9,
-      "sha256": "ffea4d1ba6345d58e8df40ba4bcaa5fe900dfbf52b6a0baef1bb2a3565e799d0",
+      "sha256": "20a2597c81ffa790bd27d14c6e83e9345bb216c135b399ab043913b6d741dd7b",
       "url": "https://mmadecisions.com/decision/16490/Kevin-Vallejos-vs-Aljamain-Sterling"
     },
     {
