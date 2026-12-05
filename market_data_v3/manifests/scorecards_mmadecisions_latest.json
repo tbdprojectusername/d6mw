@@ -3,42 +3,12 @@
   "decisions_refreshed": 12,
   "direct_feature_use": false,
   "discovery_year": 2026,
-  "generated_utc": "2026-12-04T19:29:04.972374+00:00",
+  "generated_utc": "2026-12-05T18:59:11.535800+00:00",
   "global_requests_per_second": 4.0,
   "known_pages_refreshed": 12,
   "output": "store/reference/source=mmadecisions/dataset=official_scorecards/data.parquet",
-  "output_sha256": "6e0888805e6973f1def4d5cbfad3464d81396c9941c43fcb6e5778667513a55e",
+  "output_sha256": "b7d05b12f355c82ea4eb6cb1039eb7120ba7954995db25e73789dc906cbbd2f5",
   "pages": [
-    {
-      "rows": 9,
-      "sha256": "fa7a7271f35386d218ddfc0651e9626d3389fc54928c108ff861a85483fd10eb",
-      "url": "https://mmadecisions.com/decision/16487/Ikram-Aliskerov-vs-Jared-Cannonier"
-    },
-    {
-      "rows": 9,
-      "sha256": "c8577ab728abd860e97f591c19c65880ed76d9595297ddca1df35a14672cfe3a",
-      "url": "https://mmadecisions.com/decision/16488/Kyoji-Horiguchi-vs-Asu-Almabayev"
-    },
-    {
-      "rows": 9,
-      "sha256": "19035f35df16a05a2f160816ffa3fb4152f2f34f46527a0777656ac30e8d30fa",
-      "url": "https://mmadecisions.com/decision/16489/Dan-Hooker-vs-Brian-Ortega"
-    },
-    {
-      "rows": 9,
-      "sha256": "20a2597c81ffa790bd27d14c6e83e9345bb216c135b399ab043913b6d741dd7b",
-      "url": "https://mmadecisions.com/decision/16490/Kevin-Vallejos-vs-Aljamain-Sterling"
-    },
-    {
-      "rows": 9,
-      "sha256": "f1768619c57bc510d2e22d3e8426681f51824506595d28dd88b53191a7be2e92",
-      "url": "https://mmadecisions.com/decision/16492/Mohamed-El-Karchouh-vs-Kevin-Kehoe"
-    },
-    {
-      "rows": 9,
-      "sha256": "af7fcb65f1e1300d631046701806487f390af4c0632812c409b04059b721f4c1",
-      "url": "https://mmadecisions.com/decision/16493/Jordan-Molinari-vs-Mariano-Neto"
-    },
     {
       "rows": 9,
       "sha256": "beccad33e39d67e3f330b2b3c888482f9ef8c24a1286ee78e6462404b26a7370",
@@ -68,10 +38,40 @@
       "rows": 9,
       "sha256": "44a8e3d403b86dd8140dccaef8a540bd444a2d25313cdb85c08bd3c2da6b8ef8",
       "url": "https://mmadecisions.com/decision/16499/Jack-McLoughlin-vs-Jack-Corr"
+    },
+    {
+      "rows": 9,
+      "sha256": "e92832119a377771089275dfd1036a9f8ad441d6732ce0ed814d5b64721da697",
+      "url": "https://mmadecisions.com/decision/16500/Anvarbek-Daniyalbekov-vs-Robert-Bryczek"
+    },
+    {
+      "rows": 9,
+      "sha256": "de13ca2643130b444b6c92e1f8be616a42580a595db97d17504287c5cb29f64b",
+      "url": "https://mmadecisions.com/decision/16501/Jun-Yong-Park-vs-Marco-Tulio"
+    },
+    {
+      "rows": 9,
+      "sha256": "419edb73132453820b7aeb33e721033feb6332f987b86cad53bded46a8096b79",
+      "url": "https://mmadecisions.com/decision/16502/Pavel-Andrusca-vs-Mehemmedali-Osmanli"
+    },
+    {
+      "rows": 9,
+      "sha256": "dba7bba2c18067ca803c9e34cbc0e02eda25cfe305a6814dd950ff6166d91f3f",
+      "url": "https://mmadecisions.com/decision/16504/Matthieu-Letho-Duclos-vs-Modestino-Rodrigues"
+    },
+    {
+      "rows": 9,
+      "sha256": "d68fab7173eebe0360b8bfc61dac51b08e3731a9626d768a0ef3686a2e0ec0a5",
+      "url": "https://mmadecisions.com/decision/16506/Abdul-Hussein-vs-Hecher-Sosa"
+    },
+    {
+      "rows": 9,
+      "sha256": "176a25abfd13815a04817307742d0e5878f4825ff97c1643b42f10cedcf5003d",
+      "url": "https://mmadecisions.com/decision/16508/Magomed-Tuchalov-vs-Ion-Cutelaba"
     }
   ],
   "pages_refreshed": 12,
   "source_pacing_seconds": 0.25,
-  "total_rows": 35472,
+  "total_rows": 35526,
   "workers": 6
 }

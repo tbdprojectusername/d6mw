@@ -1,20 +1,20 @@
 {
   "contract": "OCTAGON-PROSPECTIVE-SNAPSHOT-1",
   "direct_feature_use": false,
-  "generated_utc": "2026-12-04T19:29:22.114645+00:00",
+  "generated_utc": "2026-12-05T18:59:25.844510+00:00",
   "outputs": [
     {
-      "output": "store/snapshots/source=octagon_api/dataset=rankings/snapshot_date=2026-12-04/data.parquet",
+      "output": "store/snapshots/source=octagon_api/dataset=rankings/snapshot_date=2026-12-05/data.parquet",
       "rows": 208,
-      "sha256": "9dd360cc42b17aef8910a30143e6c718b704858753b8d72ee462ca82069f049c",
+      "sha256": "871efad3e9d8025dec4c485528ebb8375371d37f37494d6c2f3677659433a33f",
       "table": "rankings"
     },
     {
-      "output": "store/snapshots/source=octagon_api/dataset=roster/snapshot_date=2026-12-04/data.parquet",
+      "output": "store/snapshots/source=octagon_api/dataset=roster/snapshot_date=2026-12-05/data.parquet",
       "rows": 174,
-      "sha256": "eeee24c29b45952ee5e527c31a19f54097ae568687543bf89fc911793433a39e",
+      "sha256": "2f29bbd2d8ba96274fcd763c788dae85f3e174a6d7f146cef4bd1778d9b70fe4",
       "table": "roster"
     }
   ],
-  "snapshot_date": "2026-12-04"
+  "snapshot_date": "2026-12-05"
 }
