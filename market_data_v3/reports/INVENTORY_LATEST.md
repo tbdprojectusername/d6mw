@@ -1,7 +1,7 @@
 # Market data inventory
 
-Generated: 2026-12-05T18:59:30.683551+00:00
-Parquet: 578 files / 509.9 MiB
+Generated: 2026-12-06T18:54:28.878935+00:00
+Parquet: 580 files / 509.9 MiB
 
 ## Live capture
 
@@ -84,7 +84,7 @@ Parquet: 578 files / 509.9 MiB
 | greco_ufcstats | fight_stats | 42,492 |
 | greco_ufcstats | fighter_details | 4,629 |
 | greco_ufcstats | fighter_tott | 4,630 |
-| mmadecisions | official_scorecards | 35,526 |
+| mmadecisions | official_scorecards | 35,559 |
 | mmadecisions_reconciliation | ufc_scorecard_identity | 3,120 |
 | mmadecisions_snapshot | ufc_decision_index | 3,547 |
 | mmadecisions_snapshot | ufc_judge_rounds | 28,690 |
@@ -95,7 +95,7 @@ Parquet: 578 files / 509.9 MiB
 
 | Source | Table | Rows | First | Last |
 |---|---|---:|---|---|
-| octagon_api | rankings | 21,216 | 2026-08-23 | 2026-12-05 |
-| octagon_api | roster | 17,748 | 2026-08-23 | 2026-12-05 |
+| octagon_api | rankings | 21,424 | 2026-08-23 | 2026-12-06 |
+| octagon_api | roster | 17,922 | 2026-08-23 | 2026-12-06 |
 
 Historical book policy is preserved separately from effective row eligibility; unresolved rows remain unusable. Raw reference and snapshot tables also remain feature-ineligible until point-in-time canonical transforms pass their own gates.
