@@ -3,75 +3,75 @@
   "decisions_refreshed": 12,
   "direct_feature_use": false,
   "discovery_year": 2026,
-  "generated_utc": "2026-12-06T18:54:11.455215+00:00",
+  "generated_utc": "2026-12-08T00:04:27.500661+00:00",
   "global_requests_per_second": 4.0,
   "known_pages_refreshed": 12,
   "output": "store/reference/source=mmadecisions/dataset=official_scorecards/data.parquet",
-  "output_sha256": "74668718456fdce46ca3292e85ec37e3b07bb45c5c37aeba06f97b9efe5c0e7e",
+  "output_sha256": "5bebc3a4fdca7480cfe769397c8291ffab4d748e83995846435b5ef9a7f507dd",
   "pages": [
     {
       "rows": 9,
-      "sha256": "ca32825955307e23c0bd397299bee103e4b2ad8c3d7e86d828c8de003b2e442a",
-      "url": "https://mmadecisions.com/decision/16497/Chasen-Blair-vs-Nathan-Jones"
-    },
-    {
-      "rows": 9,
-      "sha256": "23e9a44e5ef40c583d67421a23f041af102566e95f267ac04f92c04709e5cd9a",
-      "url": "https://mmadecisions.com/decision/16498/Branden-Guest-vs-Owen-Cartridge"
-    },
-    {
-      "rows": 9,
-      "sha256": "44a8e3d403b86dd8140dccaef8a540bd444a2d25313cdb85c08bd3c2da6b8ef8",
-      "url": "https://mmadecisions.com/decision/16499/Jack-McLoughlin-vs-Jack-Corr"
-    },
-    {
-      "rows": 9,
-      "sha256": "e8cba013ec204ab476d98ad6612c0fb9db737a3fc9df85f5fea9fe7c3c681f83",
+      "sha256": "ba52c00959290920adf10b49a6e40794d15692cb585b3ae9ac35e5bb3b1df9ea",
       "url": "https://mmadecisions.com/decision/16500/Anvarbek-Daniyalbekov-vs-Robert-Bryczek"
     },
     {
       "rows": 9,
-      "sha256": "ff497f4edf33688d8e22814ad75a22009b1da2e76e0aadec6d6d45cd7861f8a6",
+      "sha256": "030515cdd787d2156ad5bfcb578bbc72c2b107ff141516258b077266c9d4b275",
       "url": "https://mmadecisions.com/decision/16501/Jun-Yong-Park-vs-Marco-Tulio"
     },
     {
       "rows": 9,
-      "sha256": "ea7c135d4473ea458ae445293a41d54a47ef2d583983c83e31937efde1b9e622",
+      "sha256": "4e0436a0d06f50a36fccf0bb427748a11d32fb92c7119a9d7a4a067b6088fd06",
       "url": "https://mmadecisions.com/decision/16502/Pavel-Andrusca-vs-Mehemmedali-Osmanli"
     },
     {
       "rows": 9,
-      "sha256": "3b1cf366f5ce1e71a4eb5cfba4908e208877bb9ba22951f6db226eb4a379a14f",
+      "sha256": "e32bc9a1fc12768d8a75559d6f966c21c6fb040a3894f24568462a51a006df0b",
       "url": "https://mmadecisions.com/decision/16504/Matthieu-Letho-Duclos-vs-Modestino-Rodrigues"
     },
     {
       "rows": 9,
-      "sha256": "17bc93479aa110ad271301ecb301efae524f11c38174c7f3713314f85538010d",
+      "sha256": "d4770d139d6b34e4ff160b5d77c719321447e099b0b80f7543ac7f278285932b",
       "url": "https://mmadecisions.com/decision/16506/Abdul-Hussein-vs-Hecher-Sosa"
     },
     {
       "rows": 9,
-      "sha256": "5651524987c28616513eefa4016d0b69442463d26eff2201d7620f6536b465d1",
+      "sha256": "e428bbde8fd81d958a10d8e8db9fc5516eeafa9912748c2707681343a8e1ffcd",
       "url": "https://mmadecisions.com/decision/16508/Magomed-Tuchalov-vs-Ion-Cutelaba"
     },
     {
       "rows": 9,
-      "sha256": "527dac6e40438ed4269791ebc3eceb9fbf3aedc5f6a70fe9a45bc73d398428d3",
+      "sha256": "1c66db9bfbe5566ebf8eaf5123bc14ddb5108deb9f9cc244aaa9c758f9868dbf",
       "url": "https://mmadecisions.com/decision/16510/Levan-Chokheli-vs-Islam-Dulatov"
     },
     {
       "rows": 9,
-      "sha256": "a45fe0b40090fba0023b2d18d99ab35ba6af945b2652763e2bd20c3522fbbf81",
+      "sha256": "e79a8da5ec6cca6ee51cac84181e497a6f6f26b122f7e40571b786c08d5348f6",
       "url": "https://mmadecisions.com/decision/16511/Luke-Riley-vs-Gabriel-Santos"
     },
     {
       "rows": 15,
-      "sha256": "2732d078cf7f6e9842037e2203c96a0688374da4356d075f8022bf0acaeda17f",
+      "sha256": "f2483e218ce1b68c8ae07592fcc2ca75127737b22c087fafe2baec915a3e4b5d",
       "url": "https://mmadecisions.com/decision/16513/Roman-Kopylov-vs-Israel-Adesanya"
+    },
+    {
+      "rows": 9,
+      "sha256": "3e61495ef075e317a91dacb56f091866b280cb8186169bae9c5b360f27147506",
+      "url": "https://mmadecisions.com/decision/16514/Leon-Armes-vs-Manny-Akpan"
+    },
+    {
+      "rows": 9,
+      "sha256": "65fa1e56359c851f7f3c5d62037b887ddf24bccf0258cbb7b90b714b4349b385",
+      "url": "https://mmadecisions.com/decision/16515/Zanyar-Kamaran-vs-Kai-Holmes"
+    },
+    {
+      "rows": 9,
+      "sha256": "8013902bb7d5eb0eef5db4fae57a29e1209afb403ef02136fe9a32c463343bc7",
+      "url": "https://mmadecisions.com/decision/16516/Leon-Aliu-vs-Chris-Bungard"
     }
   ],
   "pages_refreshed": 12,
   "source_pacing_seconds": 0.25,
-  "total_rows": 35559,
+  "total_rows": 35586,
   "workers": 6
 }

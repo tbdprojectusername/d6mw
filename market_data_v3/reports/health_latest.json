@@ -148,12 +148,12 @@
   ],
   "contract": "MARKET-DATA-VALIDATION-1",
   "failures": [],
-  "generated_utc": "2026-12-06T18:54:27.332542+00:00",
+  "generated_utc": "2026-12-08T00:04:47.590946+00:00",
   "historical_prop_rows": 1446875,
   "history_rows": 7101288,
   "live_prop_rows": 638140,
   "live_rows": 4882369,
-  "reference_rows": 152533,
+  "reference_rows": 152560,
   "snapshot_rows": 39346,
   "status": "PASS"
 }
