@@ -6,7 +6,7 @@ Live rows: 4,882,369
 Historical rows: 7,101,288
 Historical prop outcomes: 1,446,875
 Live prop observations: 638,140
-Reference rows: 152,560
+Reference rows: 152,702
 Snapshot rows: 39,346
 
 | Check | Result | Value |

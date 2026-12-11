@@ -3,11 +3,11 @@
   "decisions_refreshed": 12,
   "direct_feature_use": false,
   "discovery_year": 2026,
-  "generated_utc": "2026-12-10T01:08:50.227842+00:00",
+  "generated_utc": "2026-12-11T03:54:51.388331+00:00",
   "global_requests_per_second": 4.0,
   "known_pages_refreshed": 12,
   "output": "store/reference/source=mmadecisions/dataset=official_scorecards/data.parquet",
-  "output_sha256": "3ef0041d648369fcbec2670f4c585287a21f20656f1b984cbfb06442456a4aa5",
+  "output_sha256": "d4b9a1e9bef189c26bc6405a34f8b58702612885498395e59ec7162e219c027e",
   "pages": [
     {
       "rows": 9,
@@ -16,42 +16,42 @@
     },
     {
       "rows": 9,
-      "sha256": "74e4c61f7f3841209cb6a960797f299e31ff38ac4adc65b32031142adc4cf176",
+      "sha256": "1602d98e627e5f94e98a5882843afe936714906d43d320a4ab1ad64288fbbb13",
       "url": "https://mmadecisions.com/decision/16501/Jun-Yong-Park-vs-Marco-Tulio"
     },
     {
       "rows": 9,
-      "sha256": "e430763fb37aff3ac179a71881908a7bce2d6051b9f7eefc89b2892d85549f29",
+      "sha256": "72a62561233abddb44a10846353fa35e2ff61c4fe66c3fba46be427a7177d525",
       "url": "https://mmadecisions.com/decision/16502/Pavel-Andrusca-vs-Mehemmedali-Osmanli"
     },
     {
       "rows": 9,
-      "sha256": "3dd0ae1c11241f4d238758bc99ee25af2218d7e4263ed9b5e6f58b353e348bed",
+      "sha256": "ab76a23ac566b27f77dc9416ee09b989d6e57f73cfae3b9962f36ca8f7291760",
       "url": "https://mmadecisions.com/decision/16504/Matthieu-Letho-Duclos-vs-Modestino-Rodrigues"
     },
     {
       "rows": 9,
-      "sha256": "f5ed581afa69b1574e0ad98701c35cbf6b940f2b26b7b9b0a3e3c19de7d50b44",
+      "sha256": "4136e2abb918c60f0ec8477d8115cbfbd1e1cf98201e06767a307f50d70a9ac6",
       "url": "https://mmadecisions.com/decision/16506/Abdul-Hussein-vs-Hecher-Sosa"
     },
     {
       "rows": 9,
-      "sha256": "68cf569351562d1d8c4a7df9d9002a54b6bbfc1a0175e40df7eeb8ac38ae8881",
+      "sha256": "21faef61c17e43f1c4b3b9b96a6755f7796228ce828fef928c5d227fd2a4a8f3",
       "url": "https://mmadecisions.com/decision/16508/Magomed-Tuchalov-vs-Ion-Cutelaba"
     },
     {
       "rows": 9,
-      "sha256": "ca0ca8277b2d8960f8db7afd38fc004a51e3a279f301e3e095a1525b3710bdf4",
+      "sha256": "c9c6fa767d3a5577495ddcf82b5e508dbdb3de8a41198a680b8689e0f1ec85db",
       "url": "https://mmadecisions.com/decision/16510/Levan-Chokheli-vs-Islam-Dulatov"
     },
     {
       "rows": 9,
-      "sha256": "3833ac210c14be206f1136698d955beb96ee001aec3570c8cfb6b4ba8aeb73b9",
+      "sha256": "a6d4b84fed468df61e2713b0f9482f7e4382da68382d7f104b346791f9bd4268",
       "url": "https://mmadecisions.com/decision/16511/Luke-Riley-vs-Gabriel-Santos"
     },
     {
       "rows": 15,
-      "sha256": "b3734f790d4003d6dae736e99f251c66d6b6512c743416f37d7e8a4b02b495ab",
+      "sha256": "95736b7b8d9c462a340799c5755d2e910494d10da0868d6c04cdfce4aaf6348b",
       "url": "https://mmadecisions.com/decision/16513/Roman-Kopylov-vs-Israel-Adesanya"
     },
     {
