@@ -3,11 +3,11 @@
   "decisions_refreshed": 12,
   "direct_feature_use": false,
   "discovery_year": 2026,
-  "generated_utc": "2026-12-11T03:54:51.388331+00:00",
+  "generated_utc": "2026-12-12T03:47:06.254842+00:00",
   "global_requests_per_second": 4.0,
   "known_pages_refreshed": 12,
   "output": "store/reference/source=mmadecisions/dataset=official_scorecards/data.parquet",
-  "output_sha256": "d4b9a1e9bef189c26bc6405a34f8b58702612885498395e59ec7162e219c027e",
+  "output_sha256": "ef65f0bfea4fce4be47325023badaeb8f4e89897a096d0c2d6b08a449c7bd604",
   "pages": [
     {
       "rows": 9,
@@ -36,22 +36,22 @@
     },
     {
       "rows": 9,
-      "sha256": "21faef61c17e43f1c4b3b9b96a6755f7796228ce828fef928c5d227fd2a4a8f3",
+      "sha256": "9891ecd7fa57f7d32e10619bbb1592cc83ea3e18ad1b745399fc51f5971b52ba",
       "url": "https://mmadecisions.com/decision/16508/Magomed-Tuchalov-vs-Ion-Cutelaba"
     },
     {
       "rows": 9,
-      "sha256": "c9c6fa767d3a5577495ddcf82b5e508dbdb3de8a41198a680b8689e0f1ec85db",
+      "sha256": "cbb9a4313d987d45872f9fa9d1e349cc47654c31d374ca7589a198e04ab6c7c5",
       "url": "https://mmadecisions.com/decision/16510/Levan-Chokheli-vs-Islam-Dulatov"
     },
     {
       "rows": 9,
-      "sha256": "a6d4b84fed468df61e2713b0f9482f7e4382da68382d7f104b346791f9bd4268",
+      "sha256": "356be4b159b5eceda2695f20d725866f24e8cba87a5f464cd90841094e14c5c2",
       "url": "https://mmadecisions.com/decision/16511/Luke-Riley-vs-Gabriel-Santos"
     },
     {
       "rows": 15,
-      "sha256": "95736b7b8d9c462a340799c5755d2e910494d10da0868d6c04cdfce4aaf6348b",
+      "sha256": "53bc62de0db47a8bba82290be481fb620e94747fbf94f78454ce9fd91ba7be74",
       "url": "https://mmadecisions.com/decision/16513/Roman-Kopylov-vs-Israel-Adesanya"
     },
     {
