@@ -3,11 +3,11 @@
   "decisions_refreshed": 12,
   "direct_feature_use": false,
   "discovery_year": 2026,
-  "generated_utc": "2026-12-13T02:23:17.320278+00:00",
+  "generated_utc": "2026-12-14T02:13:03.267512+00:00",
   "global_requests_per_second": 4.0,
   "known_pages_refreshed": 12,
   "output": "store/reference/source=mmadecisions/dataset=official_scorecards/data.parquet",
-  "output_sha256": "29d1378cb1aaff33971b5cc1e5dd4c7d11a1f68fab739b41cd66655618792fef",
+  "output_sha256": "f4af2c9fb9d0d3a74f6280b744bbb584eb9d4af3604c94ed16c613b7eea71d61",
   "pages": [
     {
       "rows": 9,
@@ -31,47 +31,47 @@
     },
     {
       "rows": 9,
-      "sha256": "2a602d526c41f563340a3f3c5ff005fc1d2419b13c17d536bc383549ebebd818",
+      "sha256": "942a32608f7d5077e7e9bfcc88260cfc2d042c4e37b4d6486cf23aee8ba9ad9a",
       "url": "https://mmadecisions.com/decision/16511/Luke-Riley-vs-Gabriel-Santos"
     },
     {
       "rows": 15,
-      "sha256": "a5312656615d42c46264a21a96f3a2d6caa649b2bb2954716fb8e099b0a7a3d5",
+      "sha256": "1e04d5c481c7391a1d3ea3745bfcdf4991e24861bbd30a4640b85859d3b12dad",
       "url": "https://mmadecisions.com/decision/16513/Roman-Kopylov-vs-Israel-Adesanya"
     },
     {
       "rows": 9,
-      "sha256": "3e61495ef075e317a91dacb56f091866b280cb8186169bae9c5b360f27147506",
-      "url": "https://mmadecisions.com/decision/16514/Leon-Armes-vs-Manny-Akpan"
-    },
-    {
-      "rows": 9,
-      "sha256": "65fa1e56359c851f7f3c5d62037b887ddf24bccf0258cbb7b90b714b4349b385",
-      "url": "https://mmadecisions.com/decision/16515/Zanyar-Kamaran-vs-Kai-Holmes"
-    },
-    {
-      "rows": 9,
-      "sha256": "45e530afb658f099987fd3d65c877b2811a395374cabe497dd024772aafe11ce",
-      "url": "https://mmadecisions.com/decision/16516/Leon-Aliu-vs-Chris-Bungard"
-    },
-    {
-      "rows": 9,
-      "sha256": "67c70e21ea580c01bd07dff9161545192660fd1324920473689b7f2454634c59",
+      "sha256": "5e57bfe1fcc1af545c737d990699ccc5caf1d9ead703d192d62d33fac1e213b8",
       "url": "https://mmadecisions.com/decision/16517/Roque-Conceicao-vs-Nilson-Rojas"
     },
     {
       "rows": 9,
-      "sha256": "e946ec17ee1a270b348964286d47f6338d91c6f4ba588df2655fe680a61ac367",
+      "sha256": "1dd9f9732e946b1a8698dbb1b614225954911fad8180f33665757e820e8b738b",
       "url": "https://mmadecisions.com/decision/16518/Angela-Hill-vs-Shanelle-Dyer"
     },
     {
       "rows": 9,
-      "sha256": "3080ed7e981479c46f713b27226b436d3a9ddcfa94ae0af9e423bfa03e4b5a26",
+      "sha256": "a4da3cc73fd2508098323f67549a7c9d2b3087209b4a4558ab689ea343e0d3d1",
       "url": "https://mmadecisions.com/decision/16519/John-Yannis-vs-Malcolm-Wellmaker"
+    },
+    {
+      "rows": 9,
+      "sha256": "bebe97449d066263c91c603dd67f6406050e26772c09257fffbadbc752c420ea",
+      "url": "https://mmadecisions.com/decision/16524/Ethyn-Ewing-vs-Kyler-Phillips"
+    },
+    {
+      "rows": 9,
+      "sha256": "0557bf834f99595afadd77d297dde2b6e02373e47fd588b64eaaa88bad3be37e",
+      "url": "https://mmadecisions.com/decision/16526/Jared-Gordon-vs-King-Green"
+    },
+    {
+      "rows": 9,
+      "sha256": "a8dc13a26fd85b985f9f26e9dd978e7eb36a5169af31aa24232291f8b8cbfc0f",
+      "url": "https://mmadecisions.com/decision/16527/Brandon-Moreno-vs-Charles-Johnson"
     }
   ],
   "pages_refreshed": 12,
   "source_pacing_seconds": 0.25,
-  "total_rows": 35613,
+  "total_rows": 35640,
   "workers": 6
 }

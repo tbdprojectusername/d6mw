@@ -1,7 +1,7 @@
 {
   "contract": "MARKET-DATA-REFERENCE-RAW-1",
   "direct_feature_use": false,
-  "generated_utc": "2026-12-13T02:23:05.722260+00:00",
+  "generated_utc": "2026-12-14T02:12:50.363499+00:00",
   "outputs": [
     {
       "columns": [
@@ -11,11 +11,11 @@
         "location"
       ],
       "output": "store/reference/source=greco_ufcstats/dataset=event_details/data.parquet",
-      "output_sha256": "59243d468dd8ee55ce371b9216861c707995aa1d6a3b5ce740e3c64ead04d411",
-      "rows": 800,
+      "output_sha256": "b4970092857be955c99ab48cd9aaf0a175e1f65713c34251a7dcd2e321dbcdf6",
+      "rows": 801,
       "source_file": "ufc_event_details.csv",
-      "source_file_bytes": 103687,
-      "source_file_sha256": "e96606ac5e7c5ee6834b86d7c41c273a04948da5d815b52fe8f30d02fcd361d5",
+      "source_file_bytes": 103811,
+      "source_file_sha256": "26f83e0199b52aaa3c3b2ee2fc48b001c03518d5bbed4cb8b8bb3f59755f5b5e",
       "table": "event_details"
     },
     {
@@ -25,11 +25,11 @@
         "url"
       ],
       "output": "store/reference/source=greco_ufcstats/dataset=fight_details/data.parquet",
-      "output_sha256": "efb93c1c79cddbcad953a40df21d1ff75e92d03455b3ed83e36e49d8c45092f7",
-      "rows": 9062,
+      "output_sha256": "e02a08f0c64ba6058696609bf7e72626543c03ffd57e9aaa4f0afa93c8bf63bb",
+      "rows": 9075,
       "source_file": "ufc_fight_details.csv",
-      "source_file_bytes": 1055436,
-      "source_file_sha256": "107a20217190851425720e2c20f431936cdb4040713686bd9d59875bc8d69bf4",
+      "source_file_bytes": 1056888,
+      "source_file_sha256": "eda451332c47ee59c820008bb67a3d407be3ef12a3b7fbbaf0e4eb3d7394a4a0",
       "table": "fight_details"
     },
     {
@@ -47,11 +47,11 @@
         "url"
       ],
       "output": "store/reference/source=greco_ufcstats/dataset=fight_results/data.parquet",
-      "output_sha256": "3abe064e826aa87d2de04a6c15da279c3b73a9eb24f772b97f7692e6301cccbf",
-      "rows": 9062,
+      "output_sha256": "6413f0235a296e7c58c13afd5c78f172d90233a6eba9f13abd5123cc1d70f6eb",
+      "rows": 9075,
       "source_file": "ufc_fight_results.csv",
-      "source_file_bytes": 2128191,
-      "source_file_sha256": "a4cbb9ef60f3d8e6b3595ad945ebd0e8168b0c3cfcd49cd6047f599d5ad1670d",
+      "source_file_bytes": 2131133,
+      "source_file_sha256": "c6c09dc847d34088dfad8d764be534463b1cd25bfacdf1a7841b40a7613befba",
       "table": "fight_results"
     },
     {
@@ -77,11 +77,11 @@
         "ground"
       ],
       "output": "store/reference/source=greco_ufcstats/dataset=fight_stats/data.parquet",
-      "output_sha256": "892ce4cba7d7c418e29098b80b581ff5d207382faac60e379ad0986c16121869",
-      "rows": 42588,
+      "output_sha256": "aac8f4a19082fe4bac55c140919ae7f15ca0d5c4e975e735b7e367d1d12fe4db",
+      "rows": 42646,
       "source_file": "ufc_fight_stats.csv",
-      "source_file_bytes": 7750324,
-      "source_file_sha256": "a231003b3fc6be2c8bea8dd0b7db621c2e96ab37fefa8fadf44d52f12f474aee",
+      "source_file_bytes": 7760900,
+      "source_file_sha256": "78f88dd2fb475884c442d0135ad3d05e4d570caa47c3c2b3ba0205e00c9c7073",
       "table": "fight_stats"
     },
     {
@@ -118,8 +118,8 @@
       "table": "fighter_tott"
     }
   ],
-  "rows": 70771,
+  "rows": 70856,
   "source": "greco_ufcstats",
   "source_directory": "/home/runner/work/_temp/ufcstats",
-  "source_revision": "9622cb8390d6ea4c33bce1b8a04139c9b72f220d"
+  "source_revision": "32a944381ee622963a979cc40fa6a9c12d401f4e"
 }
