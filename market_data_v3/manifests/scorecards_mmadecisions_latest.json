@@ -3,11 +3,11 @@
   "decisions_refreshed": 12,
   "direct_feature_use": false,
   "discovery_year": 2026,
-  "generated_utc": "2026-12-16T20:04:14.151466+00:00",
+  "generated_utc": "2026-12-17T16:58:15.948212+00:00",
   "global_requests_per_second": 4.0,
   "known_pages_refreshed": 12,
   "output": "store/reference/source=mmadecisions/dataset=official_scorecards/data.parquet",
-  "output_sha256": "34880fc0d69868fb1c016e6545b8f7801ef0c94d2b30f1602a9863d6dcea8bd5",
+  "output_sha256": "c728840591b53cd0de89c7f8e303b4a2edb118ec90511ea3e8325cb2342a1d7c",
   "pages": [
     {
       "rows": 9,
@@ -21,7 +21,7 @@
     },
     {
       "rows": 9,
-      "sha256": "7207213161476d46f017b980386d34075df4d94739629e27dfa3f90858d75e19",
+      "sha256": "2516acd2a0c2be2ad28cd04bc746468aa3d309bae98ced6096103c6cf2e4479f",
       "url": "https://mmadecisions.com/decision/16508/Magomed-Tuchalov-vs-Ion-Cutelaba"
     },
     {
@@ -31,7 +31,7 @@
     },
     {
       "rows": 9,
-      "sha256": "f0bd83c9ada556193eca0d5ed94facef3f233c873831eb569c2b3cb190226c73",
+      "sha256": "52d8ed9c3f055350e22dccbdff763351ec6bf8dca4dbac3dc033048b6cc38f56",
       "url": "https://mmadecisions.com/decision/16511/Luke-Riley-vs-Gabriel-Santos"
     },
     {
@@ -51,22 +51,22 @@
     },
     {
       "rows": 9,
-      "sha256": "c9256c72aa621322ebd28ae6b86387e65dade2498ee8c5bf80f1953c80ecb76b",
+      "sha256": "2ef3400564fb922caa251be8ae5072921f0410d42e3f145f43f79fb6b3706bca",
       "url": "https://mmadecisions.com/decision/16519/John-Yannis-vs-Malcolm-Wellmaker"
     },
     {
       "rows": 9,
-      "sha256": "2370225ea0f64b7d820f77f4ef97eb2cfb58bf1ed94619bc6bff3e1790002d79",
+      "sha256": "6666b834c8ddea3a424c4335ef9f140109095769aed2ddc2a762c738a7774d1c",
       "url": "https://mmadecisions.com/decision/16524/Ethyn-Ewing-vs-Kyler-Phillips"
     },
     {
       "rows": 9,
-      "sha256": "e894f907d39050775a59359676842e6b17dcd974d4bc133c7641225b41eb4b54",
+      "sha256": "1861f7260be81e624f1e687f8fb352dc3605ee5eb5fffae1b1a9347645693255",
       "url": "https://mmadecisions.com/decision/16526/Jared-Gordon-vs-King-Green"
     },
     {
       "rows": 9,
-      "sha256": "d53ee332ad1f4b0b1333c2ea983a7f841816e1462c56bf3831fbe77482c77352",
+      "sha256": "09d0a6e80c384ddb3b60e4477a9fdacac4e79ba9135818973a52b1c274756feb",
       "url": "https://mmadecisions.com/decision/16527/Brandon-Moreno-vs-Charles-Johnson"
     }
   ],
