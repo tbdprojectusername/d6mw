@@ -3,11 +3,11 @@
   "decisions_refreshed": 12,
   "direct_feature_use": false,
   "discovery_year": 2026,
-  "generated_utc": "2026-12-17T16:58:15.948212+00:00",
+  "generated_utc": "2026-12-18T16:30:50.750662+00:00",
   "global_requests_per_second": 4.0,
   "known_pages_refreshed": 12,
   "output": "store/reference/source=mmadecisions/dataset=official_scorecards/data.parquet",
-  "output_sha256": "c728840591b53cd0de89c7f8e303b4a2edb118ec90511ea3e8325cb2342a1d7c",
+  "output_sha256": "c89e16955a1a491898189b63d6232893538f6f8e99eab60591d58b33ebd0fbd0",
   "pages": [
     {
       "rows": 9,
@@ -31,7 +31,7 @@
     },
     {
       "rows": 9,
-      "sha256": "52d8ed9c3f055350e22dccbdff763351ec6bf8dca4dbac3dc033048b6cc38f56",
+      "sha256": "129d3e5b6aeb0e767d96db1fd475ae701d9aa35dcf947cb95e1c7a7ab26bc416",
       "url": "https://mmadecisions.com/decision/16511/Luke-Riley-vs-Gabriel-Santos"
     },
     {
@@ -56,12 +56,12 @@
     },
     {
       "rows": 9,
-      "sha256": "6666b834c8ddea3a424c4335ef9f140109095769aed2ddc2a762c738a7774d1c",
+      "sha256": "323abdb9d66aa3a76add96459dc7d5c53373457ab909aa8df074d9a2b11b9cb3",
       "url": "https://mmadecisions.com/decision/16524/Ethyn-Ewing-vs-Kyler-Phillips"
     },
     {
       "rows": 9,
-      "sha256": "1861f7260be81e624f1e687f8fb352dc3605ee5eb5fffae1b1a9347645693255",
+      "sha256": "9f0009b88032852a2994eeec24524c3f7710d610ca08dc9f5002b177dc1b5cf6",
       "url": "https://mmadecisions.com/decision/16526/Jared-Gordon-vs-King-Green"
     },
     {
