@@ -1,6 +1,6 @@
 # Historical UFC judging coverage
 
-Generated: 2026-12-18T16:31:07.382452+00:00
+Generated: 2026-12-19T15:37:51.475857+00:00
 
 - Indexed UFC decisions: 3,547
 - Bootstrap fights with valid judge-round scores: 3,120
