@@ -3,22 +3,12 @@
   "decisions_refreshed": 12,
   "direct_feature_use": false,
   "discovery_year": 2026,
-  "generated_utc": "2026-12-20T15:53:09.957513+00:00",
+  "generated_utc": "2026-12-21T19:58:28.923069+00:00",
   "global_requests_per_second": 4.0,
   "known_pages_refreshed": 12,
   "output": "store/reference/source=mmadecisions/dataset=official_scorecards/data.parquet",
-  "output_sha256": "8995108185bf2194108051eacba8cd375421cea437d5d93ba60822189b24f8bd",
+  "output_sha256": "fa2765e3998327c2c401952358990b8c991ff82255cd4bdceb101227df595ea0",
   "pages": [
-    {
-      "rows": 9,
-      "sha256": "6b573266bac29d522de7442c979ddc56e3b63f918034a11dc5d3faf61ed6ba22",
-      "url": "https://mmadecisions.com/decision/16504/Matthieu-Letho-Duclos-vs-Modestino-Rodrigues"
-    },
-    {
-      "rows": 9,
-      "sha256": "4136e2abb918c60f0ec8477d8115cbfbd1e1cf98201e06767a307f50d70a9ac6",
-      "url": "https://mmadecisions.com/decision/16506/Abdul-Hussein-vs-Hecher-Sosa"
-    },
     {
       "rows": 9,
       "sha256": "ec95cdd26738c85945b1c21baaa86503192258c6980b9c63c0147de40016d0b0",
@@ -31,7 +21,7 @@
     },
     {
       "rows": 9,
-      "sha256": "e49efeef7aee7c28289f59c1b2e1f2dd737718b78acaab0766226b4453ff91ff",
+      "sha256": "db8fd4ca5222e54207cf66e20c284c0c08a6f1956e091b8f2d779bed200d1758",
       "url": "https://mmadecisions.com/decision/16511/Luke-Riley-vs-Gabriel-Santos"
     },
     {
@@ -51,7 +41,7 @@
     },
     {
       "rows": 9,
-      "sha256": "a336982b355b9971dba3abd6ae6ab2d52010e0fb6f32f8453eef6a1eb6e1cb91",
+      "sha256": "09e1d081a446cf13ab6879aff452757412c4fd01b834d3a452e09e79bc4a1fda",
       "url": "https://mmadecisions.com/decision/16519/John-Yannis-vs-Malcolm-Wellmaker"
     },
     {
@@ -61,17 +51,27 @@
     },
     {
       "rows": 9,
-      "sha256": "9bfae08108bf9817fd69c71a34ec544e31c37f106648f93888b64fba3696a491",
+      "sha256": "e58190b32d7e326d8be88b0358209b3f6c74e2d01d19c8780abf05749d164d60",
       "url": "https://mmadecisions.com/decision/16526/Jared-Gordon-vs-King-Green"
     },
     {
       "rows": 9,
       "sha256": "1d2168126c7dcbccc02fde1dd4cb503429a255e2cb79d92743541347cd12a76e",
       "url": "https://mmadecisions.com/decision/16527/Brandon-Moreno-vs-Charles-Johnson"
+    },
+    {
+      "rows": 9,
+      "sha256": "8269943abc543e45ec605a75d7dac6d169cb8b4908a0c8ddd2465f3666a9b2aa",
+      "url": "https://mmadecisions.com/decision/16530/Alex-Lohore-vs-Oualy-Tandia"
+    },
+    {
+      "rows": 9,
+      "sha256": "e468173d8892ca396ba47e6b43faa90cb11c82987f585b79c72a72265279f318",
+      "url": "https://mmadecisions.com/decision/16531/Bryce-Meredith-vs-Dean-Garnett"
     }
   ],
   "pages_refreshed": 12,
   "source_pacing_seconds": 0.25,
-  "total_rows": 35640,
+  "total_rows": 35658,
   "workers": 6
 }

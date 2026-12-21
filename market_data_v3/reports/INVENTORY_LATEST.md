@@ -1,6 +1,6 @@
 # Market data inventory
 
-Generated: 2026-12-20T15:53:28.157370+00:00
+Generated: 2026-12-21T19:58:56.856075+00:00
 Parquet: 580 files / 509.9 MiB
 
 ## Live capture
@@ -84,7 +84,7 @@ Parquet: 580 files / 509.9 MiB
 | greco_ufcstats | fight_stats | 42,646 |
 | greco_ufcstats | fighter_details | 4,629 |
 | greco_ufcstats | fighter_tott | 4,630 |
-| mmadecisions | official_scorecards | 35,640 |
+| mmadecisions | official_scorecards | 35,658 |
 | mmadecisions_reconciliation | ufc_scorecard_identity | 3,120 |
 | mmadecisions_snapshot | ufc_decision_index | 3,547 |
 | mmadecisions_snapshot | ufc_judge_rounds | 28,690 |
