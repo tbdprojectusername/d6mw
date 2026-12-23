@@ -3,11 +3,11 @@
   "decisions_refreshed": 12,
   "direct_feature_use": false,
   "discovery_year": 2026,
-  "generated_utc": "2026-12-22T17:43:32.155812+00:00",
+  "generated_utc": "2026-12-23T17:37:35.613920+00:00",
   "global_requests_per_second": 4.0,
   "known_pages_refreshed": 12,
   "output": "store/reference/source=mmadecisions/dataset=official_scorecards/data.parquet",
-  "output_sha256": "5b01a21d3a65249f46073574b554e42a62869ad9a89ab82c951736af010b300e",
+  "output_sha256": "cce85121f1c999033162f95e548bbf004420dc8ad0175843e9a83768e7bd1f3f",
   "pages": [
     {
       "rows": 9,
@@ -21,12 +21,12 @@
     },
     {
       "rows": 9,
-      "sha256": "222277123b7e1a43bf6abf99d400632e422307c14fb992b4f51651660e44bcc3",
+      "sha256": "db8fd4ca5222e54207cf66e20c284c0c08a6f1956e091b8f2d779bed200d1758",
       "url": "https://mmadecisions.com/decision/16511/Luke-Riley-vs-Gabriel-Santos"
     },
     {
       "rows": 15,
-      "sha256": "9f0225f6423a8ff9f84e4f5c8ff38976066c3b0f4e20152a7a39e6ac8438f044",
+      "sha256": "a9dba8c754a3585b4adfa96c4d1b5c7353cb8c21e5251b5ba0b9b087ab668be6",
       "url": "https://mmadecisions.com/decision/16513/Roman-Kopylov-vs-Israel-Adesanya"
     },
     {
