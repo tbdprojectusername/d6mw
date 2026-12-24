@@ -3,11 +3,11 @@
   "decisions_refreshed": 12,
   "direct_feature_use": false,
   "discovery_year": 2026,
-  "generated_utc": "2026-12-23T17:37:35.613920+00:00",
+  "generated_utc": "2026-12-24T17:28:40.448765+00:00",
   "global_requests_per_second": 4.0,
   "known_pages_refreshed": 12,
   "output": "store/reference/source=mmadecisions/dataset=official_scorecards/data.parquet",
-  "output_sha256": "cce85121f1c999033162f95e548bbf004420dc8ad0175843e9a83768e7bd1f3f",
+  "output_sha256": "73525f9fc487d5e22c0d03a9b3d3eddb5261030b0d1c970219136d12865d331e",
   "pages": [
     {
       "rows": 9,
@@ -16,7 +16,7 @@
     },
     {
       "rows": 9,
-      "sha256": "cbb9a4313d987d45872f9fa9d1e349cc47654c31d374ca7589a198e04ab6c7c5",
+      "sha256": "8c948dd011dfffd72bf2662a14a93a5844c7e9ceb39e4250fded0f369a26fa67",
       "url": "https://mmadecisions.com/decision/16510/Levan-Chokheli-vs-Islam-Dulatov"
     },
     {
@@ -26,12 +26,12 @@
     },
     {
       "rows": 15,
-      "sha256": "a9dba8c754a3585b4adfa96c4d1b5c7353cb8c21e5251b5ba0b9b087ab668be6",
+      "sha256": "4023a3e7f6b481325939d801837c416ade3f5842bcfc4cececc0b4e964360645",
       "url": "https://mmadecisions.com/decision/16513/Roman-Kopylov-vs-Israel-Adesanya"
     },
     {
       "rows": 9,
-      "sha256": "46ffdd7989a7a071a25b67a754c968473f18cba1765adf324be33b7b60bf21d0",
+      "sha256": "a34951502c9c9eabe2ffc7f231600133a40c4d6e0c9079a185d10b8a39eae563",
       "url": "https://mmadecisions.com/decision/16517/Roque-Conceicao-vs-Nilson-Rojas"
     },
     {
@@ -41,17 +41,17 @@
     },
     {
       "rows": 9,
-      "sha256": "b5c0967185b964bda14f42c710fa65318ea203cbf7b54434e7432a6653b28fb1",
+      "sha256": "0d81a66918e13e8d6a849660007817bb40ef2985e06bd7c9208da0cba2a14fd0",
       "url": "https://mmadecisions.com/decision/16519/John-Yannis-vs-Malcolm-Wellmaker"
     },
     {
       "rows": 9,
-      "sha256": "d9aa473fc34a74cc8b0282ba19ffc9b484e91c469ccf15d9962d06f5df671c06",
+      "sha256": "bb095896e6bd2d7ce8eefab666d96fba7b0ea532ed515232a05e63da218d9e28",
       "url": "https://mmadecisions.com/decision/16524/Ethyn-Ewing-vs-Kyler-Phillips"
     },
     {
       "rows": 9,
-      "sha256": "366fb0b2b28a147c1dacf704076079bf751ebd8038e2c746eb12b708b409067b",
+      "sha256": "5dbb0350827f91464c39ba2dd27874f0db1c1029f84f7e317c40b6a9996e43e8",
       "url": "https://mmadecisions.com/decision/16526/Jared-Gordon-vs-King-Green"
     },
     {
@@ -66,7 +66,7 @@
     },
     {
       "rows": 9,
-      "sha256": "e468173d8892ca396ba47e6b43faa90cb11c82987f585b79c72a72265279f318",
+      "sha256": "b8327d19c0dd6097ab9e7f97ff438757ff91e7ede11caed9fe32435fb32f5974",
       "url": "https://mmadecisions.com/decision/16531/Bryce-Meredith-vs-Dean-Garnett"
     }
   ],
