@@ -3,11 +3,11 @@
   "decisions_refreshed": 12,
   "direct_feature_use": false,
   "discovery_year": 2026,
-  "generated_utc": "2026-12-24T17:28:40.448765+00:00",
+  "generated_utc": "2026-12-25T17:24:58.689049+00:00",
   "global_requests_per_second": 4.0,
   "known_pages_refreshed": 12,
   "output": "store/reference/source=mmadecisions/dataset=official_scorecards/data.parquet",
-  "output_sha256": "73525f9fc487d5e22c0d03a9b3d3eddb5261030b0d1c970219136d12865d331e",
+  "output_sha256": "5a638eae6550e908dd06fc1a94e3b1c23bce5ceaded37f63b97dbfbca96b6c5d",
   "pages": [
     {
       "rows": 9,
@@ -26,17 +26,17 @@
     },
     {
       "rows": 15,
-      "sha256": "4023a3e7f6b481325939d801837c416ade3f5842bcfc4cececc0b4e964360645",
+      "sha256": "5cf6de34c1d6e436f3f45f54e81e960953fb88c36561ae8f4de739ace8bc9cc5",
       "url": "https://mmadecisions.com/decision/16513/Roman-Kopylov-vs-Israel-Adesanya"
     },
     {
       "rows": 9,
-      "sha256": "a34951502c9c9eabe2ffc7f231600133a40c4d6e0c9079a185d10b8a39eae563",
+      "sha256": "f91e6ea399a502742b5c33be97b36e02fd247b1f9d92052fe31eda6ec9379a40",
       "url": "https://mmadecisions.com/decision/16517/Roque-Conceicao-vs-Nilson-Rojas"
     },
     {
       "rows": 9,
-      "sha256": "aa5a75ce3459e954e94dfb39e1b22ee10a20a08b2f1dea6a642ac974172f55a5",
+      "sha256": "e3b6ae72a5e9e4a40c91092ae6d564eed7dd84b26e22a20f2b5c9199d4484d3d",
       "url": "https://mmadecisions.com/decision/16518/Angela-Hill-vs-Shanelle-Dyer"
     },
     {
@@ -66,7 +66,7 @@
     },
     {
       "rows": 9,
-      "sha256": "b8327d19c0dd6097ab9e7f97ff438757ff91e7ede11caed9fe32435fb32f5974",
+      "sha256": "d9046aa5437dae1703d8e8a0dec92c982ddc2293c8aed6ca3ee80ceb92dfa1c1",
       "url": "https://mmadecisions.com/decision/16531/Bryce-Meredith-vs-Dean-Garnett"
     }
   ],
