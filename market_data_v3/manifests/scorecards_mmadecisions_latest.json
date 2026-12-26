@@ -3,11 +3,11 @@
   "decisions_refreshed": 12,
   "direct_feature_use": false,
   "discovery_year": 2026,
-  "generated_utc": "2026-12-25T17:24:58.689049+00:00",
+  "generated_utc": "2026-12-26T16:41:22.544628+00:00",
   "global_requests_per_second": 4.0,
   "known_pages_refreshed": 12,
   "output": "store/reference/source=mmadecisions/dataset=official_scorecards/data.parquet",
-  "output_sha256": "5a638eae6550e908dd06fc1a94e3b1c23bce5ceaded37f63b97dbfbca96b6c5d",
+  "output_sha256": "1b8f0f4e71a40f267ff4ce8ce2b2386cfc88cf5b22fddc92ac6c095ad9e45b2a",
   "pages": [
     {
       "rows": 9,
@@ -21,7 +21,7 @@
     },
     {
       "rows": 9,
-      "sha256": "db8fd4ca5222e54207cf66e20c284c0c08a6f1956e091b8f2d779bed200d1758",
+      "sha256": "e49efeef7aee7c28289f59c1b2e1f2dd737718b78acaab0766226b4453ff91ff",
       "url": "https://mmadecisions.com/decision/16511/Luke-Riley-vs-Gabriel-Santos"
     },
     {
@@ -31,17 +31,17 @@
     },
     {
       "rows": 9,
-      "sha256": "f91e6ea399a502742b5c33be97b36e02fd247b1f9d92052fe31eda6ec9379a40",
+      "sha256": "88a777dc265916596e8a30e97a181d3efbfe16d97d29cb3eea1f6a25abbc854a",
       "url": "https://mmadecisions.com/decision/16517/Roque-Conceicao-vs-Nilson-Rojas"
     },
     {
       "rows": 9,
-      "sha256": "e3b6ae72a5e9e4a40c91092ae6d564eed7dd84b26e22a20f2b5c9199d4484d3d",
+      "sha256": "aa5a75ce3459e954e94dfb39e1b22ee10a20a08b2f1dea6a642ac974172f55a5",
       "url": "https://mmadecisions.com/decision/16518/Angela-Hill-vs-Shanelle-Dyer"
     },
     {
       "rows": 9,
-      "sha256": "0d81a66918e13e8d6a849660007817bb40ef2985e06bd7c9208da0cba2a14fd0",
+      "sha256": "e10a171ff00ed59ae32959482966080d4b7dbd03c96c061b780b2b98a75bc50d",
       "url": "https://mmadecisions.com/decision/16519/John-Yannis-vs-Malcolm-Wellmaker"
     },
     {
@@ -66,7 +66,7 @@
     },
     {
       "rows": 9,
-      "sha256": "d9046aa5437dae1703d8e8a0dec92c982ddc2293c8aed6ca3ee80ceb92dfa1c1",
+      "sha256": "c2bfc51660d05410268fd1b2d7a866deb7cf16e6ff9e5ebcebb3b2890c2eaf08",
       "url": "https://mmadecisions.com/decision/16531/Bryce-Meredith-vs-Dean-Garnett"
     }
   ],
