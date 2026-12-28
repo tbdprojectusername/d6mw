@@ -1,7 +1,7 @@
 # Market data inventory
 
-Generated: 2026-12-28T21:12:07.821320+00:00
-Parquet: 580 files / 509.9 MiB
+Generated: 2026-12-28T23:47:30.600785+00:00
+Parquet: 580 files / 510.0 MiB
 
 ## Live capture
 
@@ -89,7 +89,7 @@ Parquet: 580 files / 509.9 MiB
 | mmadecisions_snapshot | ufc_decision_index | 3,547 |
 | mmadecisions_snapshot | ufc_judge_rounds | 28,690 |
 | ufc_datalab | scorecards_ocr | 2,251 |
-| ufc_datalab | stats_raw | 8,737 |
+| ufc_datalab | stats_raw | 9,021 |
 
 ## Prospective snapshots
 

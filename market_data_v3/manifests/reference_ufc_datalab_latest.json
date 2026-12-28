@@ -1,7 +1,7 @@
 {
   "contract": "MARKET-DATA-REFERENCE-RAW-1",
   "direct_feature_use": false,
-  "generated_utc": "2026-12-21T22:02:05.466708+00:00",
+  "generated_utc": "2026-12-28T23:47:21.499222+00:00",
   "outputs": [
     {
       "columns": [
@@ -80,19 +80,31 @@
         "red_fighter_sig_str_clinch_pct",
         "blue_fighter_sig_str_clinch_pct",
         "red_fighter_sig_str_ground_pct",
-        "blue_fighter_sig_str_ground_pct"
+        "blue_fighter_sig_str_ground_pct",
+        "fight_id",
+        "event_id",
+        "red_fighter_id",
+        "blue_fighter_id",
+        "fight_url",
+        "event_url",
+        "red_fighter_url",
+        "blue_fighter_url",
+        "red_corner",
+        "blue_corner",
+        "source_provider",
+        "identity_status"
       ],
       "output": "store/reference/source=ufc_datalab/dataset=stats_raw/data.parquet",
-      "output_sha256": "27b0051a9225387334b657f5cb19bb43fd90c56a78813fdfaa7257fb12151700",
-      "rows": 8737,
+      "output_sha256": "1b73679e53f7c1b3851d51c78a1008d5f0b1a0b9d2d5bcb1347cb894fa63b427",
+      "rows": 9021,
       "source_file": "data/stats/stats_raw.csv",
-      "source_file_bytes": 4249642,
-      "source_file_sha256": "f2fefa556e0ff05cf9e623fcb93beb30a8f24419e14c081e16185f2eb2e7d093",
+      "source_file_bytes": 4840001,
+      "source_file_sha256": "8bdf8f1c062e9bf6c51d418f36e320eafc01dc39ac41e9f348f655b78bab9ba8",
       "table": "stats_raw"
     }
   ],
-  "rows": 10988,
+  "rows": 11272,
   "source": "ufc_datalab",
   "source_directory": "/home/runner/work/_temp/datalab",
-  "source_revision": "3268146c05211de9deab8b9b4c0bb4a954815f0b"
+  "source_revision": "0eb5b68bafc7ae86052680b5e525ed239feb6cd4"
 }
