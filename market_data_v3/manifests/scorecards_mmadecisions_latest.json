@@ -3,25 +3,25 @@
   "decisions_refreshed": 12,
   "direct_feature_use": false,
   "discovery_year": 2026,
-  "generated_utc": "2026-12-27T17:08:10.785841+00:00",
+  "generated_utc": "2026-12-28T21:11:42.021860+00:00",
   "global_requests_per_second": 4.0,
   "known_pages_refreshed": 12,
   "output": "store/reference/source=mmadecisions/dataset=official_scorecards/data.parquet",
-  "output_sha256": "e2c5599a454105b99aabe0428c00569e1934503d761c52fdcd7be7980e17e077",
+  "output_sha256": "665b1b42dd808fbabb6bf4a87527993747137a3720ff8f3c80db24d3bd8baa94",
   "pages": [
     {
       "rows": 9,
-      "sha256": "ec95cdd26738c85945b1c21baaa86503192258c6980b9c63c0147de40016d0b0",
+      "sha256": "9ca13daf2971edbe710b87cbcf3e714b8fd3ddbd6584575ba06402aad4910700",
       "url": "https://mmadecisions.com/decision/16508/Magomed-Tuchalov-vs-Ion-Cutelaba"
     },
     {
       "rows": 9,
-      "sha256": "75cdf9b59b93969b1265aa30476e2c81bf783ef41cb3acafd471dea4ec74452e",
+      "sha256": "2b7236187fcb74fbeb44fa70360106f706c83716b534eb787f0d76ecddcd8fdc",
       "url": "https://mmadecisions.com/decision/16510/Levan-Chokheli-vs-Islam-Dulatov"
     },
     {
       "rows": 9,
-      "sha256": "1725156de59cad0a9d35dd17e7458eb66afe744b3cdfb4a25005e1774b095c09",
+      "sha256": "fc6cf0fc27f77faa056b6a69d2766fc56392714c89669f3bc479ba3b13e48872",
       "url": "https://mmadecisions.com/decision/16511/Luke-Riley-vs-Gabriel-Santos"
     },
     {
@@ -31,7 +31,7 @@
     },
     {
       "rows": 9,
-      "sha256": "88a777dc265916596e8a30e97a181d3efbfe16d97d29cb3eea1f6a25abbc854a",
+      "sha256": "c45215e6e808e208d0003b2790a32a52e9be106264f384bda9eee62ee284d0bd",
       "url": "https://mmadecisions.com/decision/16517/Roque-Conceicao-vs-Nilson-Rojas"
     },
     {
@@ -56,7 +56,7 @@
     },
     {
       "rows": 9,
-      "sha256": "93bf8c02f8458dd2c6739280f895b524e7f989237a797681e84e338347dd43c5",
+      "sha256": "b07c216aa48341b094a5d48afbce490bed58a4b70f0a2648d62016226fda4104",
       "url": "https://mmadecisions.com/decision/16527/Brandon-Moreno-vs-Charles-Johnson"
     },
     {
