@@ -3,11 +3,11 @@
   "decisions_refreshed": 12,
   "direct_feature_use": false,
   "discovery_year": 2026,
-  "generated_utc": "2026-12-28T21:11:42.021860+00:00",
+  "generated_utc": "2026-12-29T18:19:54.645658+00:00",
   "global_requests_per_second": 4.0,
   "known_pages_refreshed": 12,
   "output": "store/reference/source=mmadecisions/dataset=official_scorecards/data.parquet",
-  "output_sha256": "665b1b42dd808fbabb6bf4a87527993747137a3720ff8f3c80db24d3bd8baa94",
+  "output_sha256": "2850514362466cacb757bce0c26a4f90e4d595d6af1531268bd5e9c942c4e18b",
   "pages": [
     {
       "rows": 9,
@@ -21,17 +21,17 @@
     },
     {
       "rows": 9,
-      "sha256": "fc6cf0fc27f77faa056b6a69d2766fc56392714c89669f3bc479ba3b13e48872",
+      "sha256": "5e8d3b4bb9e5f55739879e280d2b17c9952d076976375ac0dd60280054977e97",
       "url": "https://mmadecisions.com/decision/16511/Luke-Riley-vs-Gabriel-Santos"
     },
     {
       "rows": 15,
-      "sha256": "f4d4ea46e5f0af5c8785cac3597c466df2045cfbbbe900ecab36cbfd7fe68534",
+      "sha256": "204115045eb590b4786dea8373d67660cb38d6a4d2451ce9f8758e42c65106bc",
       "url": "https://mmadecisions.com/decision/16513/Roman-Kopylov-vs-Israel-Adesanya"
     },
     {
       "rows": 9,
-      "sha256": "c45215e6e808e208d0003b2790a32a52e9be106264f384bda9eee62ee284d0bd",
+      "sha256": "88a777dc265916596e8a30e97a181d3efbfe16d97d29cb3eea1f6a25abbc854a",
       "url": "https://mmadecisions.com/decision/16517/Roque-Conceicao-vs-Nilson-Rojas"
     },
     {
@@ -51,7 +51,7 @@
     },
     {
       "rows": 9,
-      "sha256": "0ea9cff13726ea8af4b46f08ac49f2d4bfa5bc2e53e1fd9b21487c12b6ca87f8",
+      "sha256": "5dbb0350827f91464c39ba2dd27874f0db1c1029f84f7e317c40b6a9996e43e8",
       "url": "https://mmadecisions.com/decision/16526/Jared-Gordon-vs-King-Green"
     },
     {
