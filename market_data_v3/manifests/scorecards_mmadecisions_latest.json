@@ -3,11 +3,11 @@
   "decisions_refreshed": 12,
   "direct_feature_use": false,
   "discovery_year": 2026,
-  "generated_utc": "2026-12-30T18:07:19.214782+00:00",
+  "generated_utc": "2026-12-31T18:15:16.272180+00:00",
   "global_requests_per_second": 4.0,
   "known_pages_refreshed": 12,
   "output": "store/reference/source=mmadecisions/dataset=official_scorecards/data.parquet",
-  "output_sha256": "fa1e52553b60234d665ac9c13199d09b3db672866f778e848844ac023de75b8b",
+  "output_sha256": "e4b9b357349b497ac6c7434044b6eaabf69bf0b49efc75b288dfeb21c0cf2e2a",
   "pages": [
     {
       "rows": 9,
@@ -21,7 +21,7 @@
     },
     {
       "rows": 9,
-      "sha256": "1725156de59cad0a9d35dd17e7458eb66afe744b3cdfb4a25005e1774b095c09",
+      "sha256": "5e8d3b4bb9e5f55739879e280d2b17c9952d076976375ac0dd60280054977e97",
       "url": "https://mmadecisions.com/decision/16511/Luke-Riley-vs-Gabriel-Santos"
     },
     {
@@ -41,7 +41,7 @@
     },
     {
       "rows": 9,
-      "sha256": "b5c0967185b964bda14f42c710fa65318ea203cbf7b54434e7432a6653b28fb1",
+      "sha256": "0d81a66918e13e8d6a849660007817bb40ef2985e06bd7c9208da0cba2a14fd0",
       "url": "https://mmadecisions.com/decision/16519/John-Yannis-vs-Malcolm-Wellmaker"
     },
     {
@@ -56,12 +56,12 @@
     },
     {
       "rows": 9,
-      "sha256": "afce5b037bbedd53c34f6b14207fd07a6ead3db55b75dc3d51e479048b0fcebf",
+      "sha256": "393f78637f9a8eda258ab5ecae9705b0e04843326e01a7d0d5277cda53f3481a",
       "url": "https://mmadecisions.com/decision/16527/Brandon-Moreno-vs-Charles-Johnson"
     },
     {
       "rows": 9,
-      "sha256": "dead737c7ee82e12974c14e0ca97a1cc8ae3be0f7a92af235f4a026d72c970ee",
+      "sha256": "77b61d49fad8d583b91b4880e5fa45fda68db0c6342a09198e2997093e0d2959",
       "url": "https://mmadecisions.com/decision/16530/Alex-Lohore-vs-Oualy-Tandia"
     },
     {
