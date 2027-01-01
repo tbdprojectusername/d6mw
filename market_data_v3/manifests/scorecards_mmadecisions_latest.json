@@ -2,12 +2,12 @@
   "contract": "MMADECISIONS-INCREMENTAL-1",
   "decisions_refreshed": 12,
   "direct_feature_use": false,
-  "discovery_year": 2026,
-  "generated_utc": "2026-12-31T18:15:16.272180+00:00",
+  "discovery_year": 2027,
+  "generated_utc": "2027-01-01T18:35:37.671640+00:00",
   "global_requests_per_second": 4.0,
   "known_pages_refreshed": 12,
   "output": "store/reference/source=mmadecisions/dataset=official_scorecards/data.parquet",
-  "output_sha256": "e4b9b357349b497ac6c7434044b6eaabf69bf0b49efc75b288dfeb21c0cf2e2a",
+  "output_sha256": "4dabe4b4ba37a51fdf5046da578a35ee92ad5fd8129b3c8c9f17f3ceb56098ce",
   "pages": [
     {
       "rows": 9,
@@ -21,7 +21,7 @@
     },
     {
       "rows": 9,
-      "sha256": "5e8d3b4bb9e5f55739879e280d2b17c9952d076976375ac0dd60280054977e97",
+      "sha256": "07599d6ef1a812cfc36dd06b2897173df268a8c28288a1f849e5eaec6660e178",
       "url": "https://mmadecisions.com/decision/16511/Luke-Riley-vs-Gabriel-Santos"
     },
     {
@@ -36,12 +36,12 @@
     },
     {
       "rows": 9,
-      "sha256": "aa5a75ce3459e954e94dfb39e1b22ee10a20a08b2f1dea6a642ac974172f55a5",
+      "sha256": "e3b6ae72a5e9e4a40c91092ae6d564eed7dd84b26e22a20f2b5c9199d4484d3d",
       "url": "https://mmadecisions.com/decision/16518/Angela-Hill-vs-Shanelle-Dyer"
     },
     {
       "rows": 9,
-      "sha256": "0d81a66918e13e8d6a849660007817bb40ef2985e06bd7c9208da0cba2a14fd0",
+      "sha256": "b5c0967185b964bda14f42c710fa65318ea203cbf7b54434e7432a6653b28fb1",
       "url": "https://mmadecisions.com/decision/16519/John-Yannis-vs-Malcolm-Wellmaker"
     },
     {
@@ -56,12 +56,12 @@
     },
     {
       "rows": 9,
-      "sha256": "393f78637f9a8eda258ab5ecae9705b0e04843326e01a7d0d5277cda53f3481a",
+      "sha256": "b567e720462bcd5d2e2ec3f1254071a96d9165d1043cc521e32759c887f16aaf",
       "url": "https://mmadecisions.com/decision/16527/Brandon-Moreno-vs-Charles-Johnson"
     },
     {
       "rows": 9,
-      "sha256": "77b61d49fad8d583b91b4880e5fa45fda68db0c6342a09198e2997093e0d2959",
+      "sha256": "9f9d4f68d99a5df87405c7b96cf8128819139ace7173e2e8ace9a5a2f921cedb",
       "url": "https://mmadecisions.com/decision/16530/Alex-Lohore-vs-Oualy-Tandia"
     },
     {

@@ -1,6 +1,6 @@
 {
   "contract": "MARKET-DATA-INVENTORY-1",
-  "generated_utc": "2026-12-31T18:15:34.659276+00:00",
+  "generated_utc": "2027-01-01T18:35:57.175977+00:00",
   "historical_props_by_category": [
     {
       "category": "A_5",
@@ -564,7 +564,7 @@
       "source": "fightodds_live"
     }
   ],
-  "parquet_bytes": 534774269,
+  "parquet_bytes": 534774270,
   "parquet_files": 580,
   "reference_by_table": [
     {
